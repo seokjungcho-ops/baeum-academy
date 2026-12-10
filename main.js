@@ -182,7 +182,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     } catch (err) {
       submitBtn.disabled = false;
       submitBtn.querySelector('.btn-text').textContent = '문의 보내기';
-      alert('전송 중 오류가 발생했습니다. 직접 연락 주세요: joa7338@hanmail.net');
+      alert('전송 중 오류가 발생했습니다. 직접 연락 주세요: seokjungcho@gmail.com');
     }
   });
 })();
