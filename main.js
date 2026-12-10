@@ -167,13 +167,14 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
     try {
       const formData = new FormData(form);
-      const response = await fetch('https://api.web3forms.com/submit', {
+      const response = await fetch('https://formsubmit.co/ajax/seokjungcho@gmail.com', {
         method: 'POST',
+        headers: { 'Accept': 'application/json' },
         body: formData,
       });
       const result = await response.json();
 
-      if (result.success) {
+      if (result.success === true || result.success === 'true') {
         form.style.display = 'none';
         success.hidden = false;
       } else {
